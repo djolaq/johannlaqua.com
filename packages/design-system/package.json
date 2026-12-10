@@ -22,8 +22,8 @@
     "check": "node scripts/build-tokens.mjs --check && node scripts/export-network-field.mjs --check"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.0",
-    "@fontsource-variable/jetbrains-mono": "5.3.0",
-    "@fontsource/instrument-serif": "5.3.0"
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource/instrument-serif": "5.3.1"
   }
 }
